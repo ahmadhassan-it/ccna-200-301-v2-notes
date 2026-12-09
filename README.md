@@ -25,69 +25,68 @@ I read and edit every note before I publish it.
 6. Write `notes.md`, check it for mistakes, then publish
 7. Retest later (spaced review)
 
-## Level legend
-
-- **E** = I can explain it
-- **C** = I can configure it
-- **T** = I can troubleshoot it
-
 ## Roadmap
 
-Status: `Not started`, `In progress`, `Done`. Titles are my short names for the official topics.
+Titles are my short names for the official topics. A ⭐ row is the capstone lab: one big lab for the whole domain.
 
 ### 1.0 Network Infrastructure and Connectivity (25%)
 
-| Topic | Title | Status | Level |
-|---|---|---|---|
-| 1.1 | [Interface and cable issues](1.0-network-infrastructure-and-connectivity/1.1-interface-and-cable-issues/notes.md) | Done | E, C |
-| 1.2 | [Hypervisors, virtual machines and containers](1.0-network-infrastructure-and-connectivity/1.2-hypervisors-vms-and-containers/notes.md) | Done | E |
-| 1.3 | [IPv4 addressing and subnetting](1.0-network-infrastructure-and-connectivity/1.3-ipv4-troubleshooting) | Done | E, C |
-| 1.4 | [IPv6 troubleshooting](1.0-network-infrastructure-and-connectivity/1.4-ipv6-troubleshooting) | Done | (E, C, no T yet)
-| 1.5 | [Wireless principles](1.0-network-infrastructure-and-connectivity/1.5-wireless-fundamentals) | Done | (E, C, T)
-| 1.6 | [Client connectivity troubleshooting](1.0-network-infrastructure-and-connectivity/1.6-client-connectivity-troubleshooting) | Done | (E, C, T)
-| 1.7 | [DHCPv4: server, relay and client](1.0-network-infrastructure-and-connectivity/1.7-dhcpv4) | Done | (E, C, T) |
+| Topic | Title | Status |
+|---|---|---|
+| 1.1 | [Interface and cable issues](1.0-network-infrastructure-and-connectivity/1.1-interface-and-cable-issues/notes.md) |  |
+| 1.2 | [Hypervisors, virtual machines and containers](1.0-network-infrastructure-and-connectivity/1.2-hypervisors-vms-and-containers/notes.md) |  |
+| 1.3 | [IPv4 addressing and subnetting](1.0-network-infrastructure-and-connectivity/1.3-ipv4-troubleshooting) |  |
+| 1.4 | [IPv6 troubleshooting](1.0-network-infrastructure-and-connectivity/1.4-ipv6-troubleshooting) |  |
+| 1.5 | [Wireless principles](1.0-network-infrastructure-and-connectivity/1.5-wireless-fundamentals) |  |
+| 1.6 | [Client connectivity troubleshooting](1.0-network-infrastructure-and-connectivity/1.6-client-connectivity-troubleshooting) |  |
+| 1.7 | [DHCPv4: server, relay and client](1.0-network-infrastructure-and-connectivity/1.7-dhcpv4) |  |
+| ⭐ | **Capstone lab: Branch Office Network** | In progress |
 
 ### 2.0 Switching and Network Access (25%)
 
-| Topic | Title | Status | Level |
-|---|---|---|---|
-| 2.1 | Switch-to-switch and switch-to-router connectivity | Not started | |
-| 2.2 | Layer 2 switch port attributes for edge hosts | Not started | |
-| 2.3 | CDP and LLDP | Not started | |
-| 2.4 | Basic Layer 2 / Layer 3 troubleshooting | Not started | |
-| 2.5 | Rapid PVST+ | Not started | |
+| Topic | Title | Status |
+|---|---|---|
+| 2.1 | Switch-to-switch and switch-to-router connectivity | Not started |
+| 2.2 | Layer 2 switch port attributes for edge hosts | Not started |
+| 2.3 | CDP and LLDP | Not started |
+| 2.4 | Basic Layer 2 / Layer 3 troubleshooting | Not started |
+| 2.5 | Rapid PVST+ | Not started |
+| ⭐ | **Capstone lab** | Not started |
 
 ### 3.0 IP Routing (20%)
 
-| Topic | Title | Status | Level |
-|---|---|---|---|
-| 3.1 | Routing table and next hop | Not started | |
-| 3.2 | IPv4 and IPv6 static routing | Not started | |
-| 3.3 | Single-area OSPFv2 and OSPFv3 | Not started | |
-| 3.4 | HSRP and VRRP (FHRP) | Not started | |
+| Topic | Title | Status |
+|---|---|---|
+| 3.1 | Routing table and next hop | Not started |
+| 3.2 | IPv4 and IPv6 static routing | Not started |
+| 3.3 | Single-area OSPFv2 and OSPFv3 | Not started |
+| 3.4 | HSRP and VRRP (FHRP) | Not started |
+| ⭐ | **Capstone lab** | Not started |
 
 ### 4.0 Network Services and Security (20%)
 
-| Topic | Title | Status | Level |
-|---|---|---|---|
-| 4.1 | Local usernames and AAA client | Not started | |
-| 4.2 | Secure file transfer for config and software | Not started | |
-| 4.3 | NAT / PAT | Not started | |
-| 4.4 | DNS record issues | Not started | |
-| 4.5 | IPsec VPNs | Not started | |
-| 4.6 | IPv4 ACLs | Not started | |
-| 4.7 | Layer 2 security features | Not started | |
+| Topic | Title | Status |
+|---|---|---|
+| 4.1 | Local usernames and AAA client | Not started |
+| 4.2 | Secure file transfer for config and software | Not started |
+| 4.3 | NAT / PAT | Not started |
+| 4.4 | DNS record issues | Not started |
+| 4.5 | IPsec VPNs | Not started |
+| 4.6 | IPv4 ACLs | Not started |
+| 4.7 | Layer 2 security features | Not started |
+| ⭐ | **Capstone lab** | Not started |
 
 ### 5.0 AI, and Network Operations and Management (10%)
 
-| Topic | Title | Status | Level |
-|---|---|---|---|
-| 5.1 | Agentic AI in network operations | Not started | |
-| 5.2 | Prompts for generative AI | Not started | |
-| 5.3 | Network management approaches | Not started | |
-| 5.4 | SNMP | Not started | |
-| 5.5 | Configuration management (Ansible) | Not started | |
-| 5.6 | Syslog | Not started | |
+| Topic | Title | Status |
+|---|---|---|
+| 5.1 | Agentic AI in network operations | Not started |
+| 5.2 | Prompts for generative AI | Not started |
+| 5.3 | Network management approaches | Not started |
+| 5.4 | SNMP | Not started |
+| 5.5 | Configuration management (Ansible) | Not started |
+| 5.6 | Syslog | Not started |
+| ⭐ | **Capstone lab** | Not started |
 
 ## My earlier labs
 
