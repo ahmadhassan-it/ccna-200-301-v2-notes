@@ -40,7 +40,7 @@ Titles are my short names for the official topics. A ⭐ row is the capstone lab
 | 1.5 | [Wireless principles](1.0-network-infrastructure-and-connectivity/1.5-wireless-fundamentals) |  |
 | 1.6 | [Client connectivity troubleshooting](1.0-network-infrastructure-and-connectivity/1.6-client-connectivity-troubleshooting) |  |
 | 1.7 | [DHCPv4: server, relay and client](1.0-network-infrastructure-and-connectivity/1.7-dhcpv4) |  |
-| ⭐ | **Capstone lab: Branch Office Network** | In progress |
+| ⭐ | **[Capstone lab: Branch Office Network](1.0-network-infrastructure-and-connectivity/capstone-branch-office-lab/notes.md)** | |
 
 ### 2.0 Switching and Network Access (25%)
 
