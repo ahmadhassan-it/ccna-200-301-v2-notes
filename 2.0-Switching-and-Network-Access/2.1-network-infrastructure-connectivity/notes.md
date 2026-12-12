@@ -996,3 +996,47 @@ The one named in the first column of that line, for example `Vlan20`, so `interf
 - 2.3 CDP and LLDP (neighbour discovery, also shows native VLAN mismatch messages)
 - 2.4 Troubleshooting with show commands, ping, traceroute
 - 2.5 Rapid PVST+ (why STP blocks ports, root bridge, port states, PortFast, BPDU guard)
+
+---
+
+## 18. Lab screenshots (proof)
+
+### 01 Topology
+
+![01 topology](screenshots/01-topology.png)
+
+### 02 SW1: show etherchannel summary
+
+![02 sw1 etherchannel summary](screenshots/02-sw1-etherchannel-summary.png)
+
+### 03 SW2: show etherchannel summary
+
+![03 sw2 etherchannel summary](screenshots/03-sw2-etherchannel-summary.png)
+
+### 04 SW1: show interfaces trunk
+
+![04 sw1 interfaces trunk](screenshots/04-sw1-interfaces-trunk.png)
+
+### 05 SW3: show interfaces trunk
+
+![05 sw3 interfaces trunk](screenshots/05-sw3-interfaces-trunk.png)
+
+### 06 SW1: show ip interface brief
+
+![06 sw1 ip interface brief](screenshots/06-sw1-ip-interface-brief.png)
+
+### 07 SW2: show vlan brief
+
+![07 sw2 vlan brief](screenshots/07-sw2-vlan-brief.png)
+
+### 08 SW3: show vlan brief
+
+![08 sw3 vlan brief](screenshots/08-sw3-vlan-brief.png)
+
+### 09 SW1: ping R1
+
+![09 sw1 ping r1](screenshots/09-sw1-ping-r1.png)
+
+### 10 PC1: three pings
+
+![10 pc1 pings](screenshots/10-pc1-pings.png)
