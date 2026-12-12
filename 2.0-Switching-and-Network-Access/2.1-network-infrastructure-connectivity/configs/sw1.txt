@@ -1,0 +1,45 @@
+! sw1.txt  - commands used to build SW1, 3560 multilayer (plan). Compare with: show running-config
+enable
+configure terminal
+hostname SW1
+ip routing
+!
+! VLANs (each switch keeps its own list)
+vlan 10
+ name SALES
+vlan 20
+ name HR
+vlan 99
+ name NATIVE
+!
+! Layer 3 (routed) port to R1
+interface gigabitEthernet 0/1
+ description ROUTED-PORT-TO-R1
+ no switchport
+ ip address 10.0.0.1 255.255.255.252
+ no shutdown
+!
+! SVIs: the gateways for the VLANs
+interface vlan 10
+ ip address 192.168.10.1 255.255.255.0
+ no shutdown
+interface vlan 20
+ ip address 192.168.20.1 255.255.255.0
+ no shutdown
+!
+! LACP channel to SW2 (SW1 active)
+interface range fastEthernet 0/1 - 2
+ channel-group 1 mode active
+interface port-channel 1
+ switchport trunk encapsulation dot1q
+ switchport mode trunk
+ switchport trunk native vlan 99
+ switchport trunk allowed vlan 10,20
+!
+! Single trunk to SW3
+interface fastEthernet 0/3
+ switchport trunk encapsulation dot1q
+ switchport mode trunk
+ switchport trunk native vlan 99
+ switchport trunk allowed vlan 10,20
+end

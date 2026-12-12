@@ -1,0 +1,29 @@
+! sw2.txt  - commands used to build SW2, 2960 access switch (plan). Compare with: show running-config
+enable
+configure terminal
+hostname SW2
+vlan 10
+ name SALES
+vlan 20
+ name HR
+vlan 99
+ name NATIVE
+!
+! LACP channel to SW1 (SW2 passive)
+interface range gigabitEthernet 0/1 - 2
+ channel-group 1 mode passive
+interface port-channel 1
+ switchport mode trunk
+ switchport trunk native vlan 99
+ switchport trunk allowed vlan 10,20
+!
+! Access ports for the PCs
+interface fastEthernet 0/1
+ description PC1-VLAN10
+ switchport mode access
+ switchport access vlan 10
+interface fastEthernet 0/2
+ description PC2-VLAN20
+ switchport mode access
+ switchport access vlan 20
+end

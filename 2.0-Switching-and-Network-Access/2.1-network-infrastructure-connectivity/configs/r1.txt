@@ -1,0 +1,9 @@
+! r1.txt  - commands used to build R1 (plan). Compare with: show running-config
+enable
+configure terminal
+hostname R1
+interface gigabitEthernet 0/0
+ description LINK-TO-SW1-ROUTED-PORT
+ ip address 10.0.0.2 255.255.255.252
+ no shutdown
+end
