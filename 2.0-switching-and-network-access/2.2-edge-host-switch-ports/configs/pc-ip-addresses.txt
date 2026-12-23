@@ -1,0 +1,18 @@
+Lab 2.2 - IP addresses (mask 255.255.255.0 on all, no default gateway)
+
+Wired devices
+  PC1         192.168.10.11   SW1 Fa0/1   VLAN 10
+  PC3         192.168.10.12   behind the IP phone, SW1 Fa0/3   VLAN 10
+  PC4         192.168.10.13   SW2 Fa0/1   VLAN 10
+  PC2         192.168.20.11   SW1 Fa0/2   VLAN 20
+
+Wireless devices (join the AP on SW1 Fa0/12, so they are in VLAN 50)
+  Laptop      192.168.50.21
+  Smartphone  192.168.50.23
+  Printer     192.168.50.25
+
+IP phone      no IP set by hand, voice VLAN 100 on SW1 Fa0/3
+VM host       Packet Tracer Server as a stand-in, on SW1 Fa0/10 (trunk)
+
+There is no router or Layer 3 switch in this lab.
+So VLAN 10, VLAN 20 and VLAN 50 cannot talk to each other.

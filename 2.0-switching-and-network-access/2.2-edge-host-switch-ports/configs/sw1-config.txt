@@ -1,0 +1,56 @@
+! sw1-config.txt
+! Lab 2.2 - edge-host switch ports. SW1 (Catalyst 2960, Packet Tracer).
+! Only the commands typed in this lab. Unused ports are left out.
+! A 2960 keeps VLANs in vlan.dat, so they are not in show running-config.
+! power inline auto is not supported in Packet Tracer 2960
+! (error: % Invalid input detected at '^' marker.)
+!
+vlan 10
+ name STAFF
+vlan 20
+ name GUEST
+vlan 30
+ name SERVERS
+vlan 40
+ name NEWVM
+vlan 50
+ name AP
+vlan 100
+ name VOICE
+!
+interface FastEthernet0/1
+ description STAFF VLAN
+ switchport mode access
+ switchport access vlan 10
+!
+interface FastEthernet0/2
+ description GUEST VLAN
+ switchport mode access
+ switchport access vlan 20
+!
+interface FastEthernet0/3
+ description VOICE VLAN
+ switchport mode access
+ switchport access vlan 10
+ switchport voice vlan 100
+!
+interface FastEthernet0/10
+ description VM HOST
+ switchport mode trunk
+ switchport trunk allowed vlan 10,20,30,40
+!
+interface FastEthernet0/12
+ description AP VLAN
+ switchport mode access
+ switchport access vlan 50
+!
+interface range GigabitEthernet0/1 - 2
+ description TO-SW2-LACP
+ switchport mode trunk
+ switchport trunk allowed vlan 10,20,50,100
+ channel-group 1 mode active
+!
+interface Port-channel1
+ description LACP-TO-SW2
+ switchport mode trunk
+ switchport trunk allowed vlan 10,20,50,100
