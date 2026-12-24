@@ -2,7 +2,7 @@
 
 My topic-by-topic study of the Cisco CCNA 200-301 **v2.0** exam topic list, in list order (1.1, 1.2, 1.3 ...).
 
-Each topic folder has one file, `notes.md`. It is written so I can revise the whole lesson from zero:
+Each topic folder has `notes.md`, and labs also have `configs/` and `screenshots/`. The notes are written so I can revise the whole lesson from zero:
 the problem, the idea, diagrams, commands, show-output examples, common mistakes, my lab, a self-test, and my mistake log.
 
 ## How these notes are made
@@ -17,7 +17,7 @@ I read and edit every note before I publish it.
 
 ## How I study each topic
 
-1. Test first (own words, no easy options)
+1. Test first (own words, no easy options), or learn first for a brand-new topic
 2. Learn only what I got wrong, in small chunks
 3. Lab from memory in Cisco Packet Tracer
 4. Must-memorize list
@@ -47,7 +47,7 @@ Titles are my short names for the official topics. A ⭐ row is the capstone lab
 | Topic | Title | Status |
 |---|---|---|
 | 2.1 | [Switch-to-switch and switch-to-router connectivity](2.0-Switching-and-Network-Access/2.1-network-infrastructure-connectivity/notes.md) | In progress |
-| 2.2 | Layer 2 switch port attributes for edge hosts | Not started |
+| 2.2 | [Layer 2 switch port attributes for edge hosts](2.0-Switching-and-Network-Access/2.2-edge-host-switch-ports/notes.md) | In progress |
 | 2.3 | CDP and LLDP | Not started |
 | 2.4 | Basic Layer 2 / Layer 3 troubleshooting | Not started |
 | 2.5 | Rapid PVST+ | Not started |
