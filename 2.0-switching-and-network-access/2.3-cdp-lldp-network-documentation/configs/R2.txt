@@ -1,0 +1,6 @@
+hostname R2
+!
+lldp run
+!
+interface GigabitEthernet0/0
+ no shutdown

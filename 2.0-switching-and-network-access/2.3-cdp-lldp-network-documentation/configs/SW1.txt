@@ -1,0 +1,12 @@
+hostname SW1
+!
+cdp run
+lldp run
+!
+interface FastEthernet0/10
+ no cdp enable
+ no lldp transmit
+!
+interface Vlan1
+ ip address 192.168.10.2 255.255.255.0
+ no shutdown

@@ -1,0 +1,8 @@
+hostname SW2
+!
+cdp run
+lldp run
+!
+interface Vlan1
+ ip address 192.168.10.3 255.255.255.0
+ no shutdown
