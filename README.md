@@ -49,7 +49,7 @@ Titles are my short names for the official topics. A ⭐ row is the capstone lab
 | 2.1 | [Switch-to-switch and switch-to-router connectivity](2.0-switching-and-network-access/2.1-network-infrastructure-connectivity/notes.md) | In progress |
 | 2.2 | [Layer 2 switch port attributes for edge hosts](2.0-switching-and-network-access/2.2-edge-host-switch-ports/notes.md) | In progress |
 | 2.3 | [CDP and LLDP](2.0-switching-and-network-access/2.3-cdp-lldp-network-documentation/notes.md) | In progress |
-| 2.4 | Basic Layer 2 / Layer 3 troubleshooting | Not started |
+| 2.4 | Troubleshoot L2/L3 connectivity | [Notes and lab](YOUR-DOMAIN-2-FOLDER/2.4-troubleshoot-l2-l3-connectivity/notes.md) | Lab done |
 | 2.5 | Rapid PVST+ | Not started |
 | ⭐ | **Capstone lab** | Not started |
 
