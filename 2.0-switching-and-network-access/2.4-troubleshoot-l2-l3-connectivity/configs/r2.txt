@@ -1,0 +1,9 @@
+! Key lines only, checked against lab show output. Not a full running-config.
+hostname R2
+interface g0/0
+ ip address 10.50.0.1 255.255.255.0
+ no shutdown
+interface g0/1
+ ip address 10.9.9.2 255.255.255.252
+ no shutdown
+ip route 172.20.5.0 255.255.255.0 10.9.9.1

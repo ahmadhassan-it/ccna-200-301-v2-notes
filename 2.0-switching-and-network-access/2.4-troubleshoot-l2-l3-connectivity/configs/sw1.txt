@@ -1,0 +1,10 @@
+! Key lines only, checked against lab show output. Not a full running-config.
+! Access mode was a lab target; it was not shown in any output.
+hostname SW1
+vlan 15
+interface range fa0/1 - 2
+ switchport mode access
+ switchport access vlan 15
+interface g0/1
+ switchport mode access
+ switchport access vlan 15
