@@ -33,23 +33,23 @@ Titles are my short names for the official topics. A ⭐ row is the capstone lab
 
 | Topic | Title | Status |
 |---|---|---|
-| 1.1 | [Interface and cable issues](1.0-network-infrastructure-and-connectivity/1.1-interface-and-cable-issues/notes.md) |  |
-| 1.2 | [Hypervisors, virtual machines and containers](1.0-network-infrastructure-and-connectivity/1.2-hypervisors-vms-and-containers/notes.md) |  |
-| 1.3 | [IPv4 addressing and subnetting](1.0-network-infrastructure-and-connectivity/1.3-ipv4-troubleshooting) |  |
-| 1.4 | [IPv6 troubleshooting](1.0-network-infrastructure-and-connectivity/1.4-ipv6-troubleshooting) |  |
-| 1.5 | [Wireless principles](1.0-network-infrastructure-and-connectivity/1.5-wireless-fundamentals) |  |
-| 1.6 | [Client connectivity troubleshooting](1.0-network-infrastructure-and-connectivity/1.6-client-connectivity-troubleshooting) |  |
-| 1.7 | [DHCPv4: server, relay and client](1.0-network-infrastructure-and-connectivity/1.7-dhcpv4) |  |
-| ⭐ | **[Capstone lab: Branch Office Network](1.0-network-infrastructure-and-connectivity/capstone-branch-office-lab/notes.md)** | |
+| 1.1 | [Interface and cable issues](1.0-network-infrastructure-and-connectivity/1.1-interface-and-cable-issues/notes.md) | Done |
+| 1.2 | [Hypervisors, virtual machines and containers](1.0-network-infrastructure-and-connectivity/1.2-hypervisors-vms-and-containers/notes.md) | Done |
+| 1.3 | [IPv4 addressing and subnetting](1.0-network-infrastructure-and-connectivity/1.3-ipv4-troubleshooting) | Done |
+| 1.4 | [IPv6 troubleshooting](1.0-network-infrastructure-and-connectivity/1.4-ipv6-troubleshooting) | Done |
+| 1.5 | [Wireless principles](1.0-network-infrastructure-and-connectivity/1.5-wireless-fundamentals) | Done |
+| 1.6 | [Client connectivity troubleshooting](1.0-network-infrastructure-and-connectivity/1.6-client-connectivity-troubleshooting) | Done |
+| 1.7 | [DHCPv4: server, relay and client](1.0-network-infrastructure-and-connectivity/1.7-dhcpv4) | Done |
+| ⭐ | **[Capstone lab: Branch Office Network](1.0-network-infrastructure-and-connectivity/capstone-branch-office-lab/notes.md)** | Done |
 
 ### 2.0 Switching and Network Access (25%)
 
 | Topic | Title | Status |
 |---|---|---|
-| 2.1 | [Switch-to-switch and switch-to-router connectivity](2.0-switching-and-network-access/2.1-network-infrastructure-connectivity/notes.md) | In progress |
-| 2.2 | [Layer 2 switch port attributes for edge hosts](2.0-switching-and-network-access/2.2-edge-host-switch-ports/notes.md) | In progress |
-| 2.3 | [CDP and LLDP](2.0-switching-and-network-access/2.3-cdp-lldp-network-documentation/notes.md) | In progress |
-| 2.4 | Troubleshoot L2/L3 connectivity | [Notes and lab](YOUR-DOMAIN-2-FOLDER/2.4-troubleshoot-l2-l3-connectivity/notes.md) | Lab done |
+| 2.1 | [Switch-to-switch and switch-to-router connectivity](2.0-switching-and-network-access/2.1-network-infrastructure-connectivity/notes.md) | Done |
+| 2.2 | [Layer 2 switch port attributes for edge hosts](2.0-switching-and-network-access/2.2-edge-host-switch-ports/notes.md) | Done |
+| 2.3 | [CDP and LLDP](2.0-switching-and-network-access/2.3-cdp-lldp-network-documentation/notes.md) | Done |
+| 2.4 | Troubleshoot L2/L3 connectivity | [Notes and lab](2.0-switching-and-network-access/2.4-troubleshoot-l2-l3-connectivity/notes.md) | Done |
 | 2.5 | Rapid PVST+ | Not started |
 | ⭐ | **Capstone lab** | Not started |
 
