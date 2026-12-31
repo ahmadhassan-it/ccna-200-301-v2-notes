@@ -1,0 +1,23 @@
+! SW2 - commands used in the lab (not a show running-config export)
+enable
+configure terminal
+hostname SW2
+spanning-tree mode rapid-pvst
+vlan 10
+vlan 20
+exit
+interface range gi0/1 - 2
+ switchport mode trunk
+exit
+spanning-tree vlan 20 root primary
+spanning-tree vlan 10 root secondary
+interface gi0/2
+ spanning-tree guard root
+exit
+interface fa0/5
+ switchport mode access
+ switchport access vlan 10
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+exit
+end

@@ -1,0 +1,18 @@
+! SW3 - commands used in the lab (not a show running-config export)
+enable
+configure terminal
+hostname SW3
+spanning-tree mode rapid-pvst
+vlan 10
+vlan 20
+exit
+interface range gi0/1 - 2
+ switchport mode trunk
+exit
+interface fa0/5
+ switchport mode access
+ switchport access vlan 10
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+exit
+end

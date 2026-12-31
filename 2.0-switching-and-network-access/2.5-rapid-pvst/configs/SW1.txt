@@ -1,0 +1,17 @@
+! SW1 - commands used in the lab (not a show running-config export)
+enable
+configure terminal
+hostname SW1
+spanning-tree mode rapid-pvst
+vlan 10
+vlan 20
+exit
+interface range gi0/1 - 2
+ switchport mode trunk
+exit
+spanning-tree vlan 10 root primary
+spanning-tree vlan 20 root secondary
+interface gi0/2
+ spanning-tree guard root
+exit
+end
