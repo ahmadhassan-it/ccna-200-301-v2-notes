@@ -50,7 +50,7 @@ Titles are my short names for the official topics. A ⭐ row is the capstone lab
 | 2.2 | [Layer 2 switch port attributes for edge hosts](2.0-switching-and-network-access/2.2-edge-host-switch-ports/notes.md) | Done |
 | 2.3 | [CDP and LLDP](2.0-switching-and-network-access/2.3-cdp-lldp-network-documentation/notes.md) | Done |
 | 2.4 | [Troubleshoot L2/L3 connectivity](2.0-switching-and-network-access/2.4-troubleshoot-l2-l3-connectivity/notes.md) | Done |
-| 2.5 | [Rapid PVST+](2.0-switching-and-network-access/2.5-rapid-pvst/notes.md) | Done (guided lab) |
+| 2.5 | [Rapid PVST+](2.0-switching-and-network-access/2.5-rapid-pvst/notes.md) | Done |
 | ⭐ | **Capstone lab** | Not started |
 
 ### 3.0 IP Routing (20%)
